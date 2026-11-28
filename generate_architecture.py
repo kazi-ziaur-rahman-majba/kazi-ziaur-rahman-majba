@@ -43,17 +43,17 @@ themes = {
 }
 
 left = [
-    ("Solution Architecture", "system design · API design", ["@bp"]),
-    ("Frontend", "React · Next.js · TypeScript", ["react", "nextjs", "ts"]),
-    ("Backend Engineering", "NestJS · Node.js · Express", ["nestjs", "nodejs", "express"]),
-    ("DevOps & Deployment", "Docker · CI/CD · Git", ["docker", "git", "githubactions"]),
+    ("Languages", "TypeScript · JavaScript · Go · C++", ["ts", "js", "go", "cpp"]),
+    ("Frontend", "React · Next.js · Tailwind · Bootstrap", ["react", "nextjs", "tailwind", "bootstrap"]),
+    ("Backend Engineering", "NestJS · Node.js · Express · Go", ["nestjs", "nodejs", "express", "go"]),
+    ("State & Testing", "Zustand · Jotai · TanStack · Jest", ["react", "ts", "jest"]),
 ]
 
 right = [
-    ("AI / Integration", "RAG · LLM · API Integration", ["py", "firebase"]),
-    ("Backend Architecture", "REST API · Authentication", ["nestjs", "express"]),
-    ("Databases", "PostgreSQL · MySQL · MongoDB", ["postgres", "mysql", "mongodb"]),
-    ("Tools & Workflow", "VS Code · Figma · GitHub", ["vscode", "figma", "github"]),
+    ("Solution Architecture", "OOP · Data Structures · REST · RBAC", ["@bp"]),
+    ("AI / Integration", "RAG · Gemini · Chatbot Workflows", ["firebase", "ts"]),
+    ("Databases", "MySQL · MongoDB · Firebase", ["mysql", "mongodb", "firebase"]),
+    ("Tools & Workflow", "VS Code · Git · GitHub · Cursor", ["vscode", "git", "github"]),
 ]
 
 

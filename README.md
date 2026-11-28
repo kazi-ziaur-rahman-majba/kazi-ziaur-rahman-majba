@@ -26,58 +26,59 @@
     <td>
       <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
       <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" />
+      <img alt="Go" src="https://img.shields.io/badge/-Go%20(Golang)-00ADD8?style=flat&logo=go&logoColor=white" />
+      <img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" />
     </td>
   </tr>
 
   <tr>
-    <td><strong>Frontend</strong></td>
+    <td><strong>Frontend &amp; UI</strong></td>
     <td>
-      <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black" />
+      <img alt="React" src="https://img.shields.io/badge/-React.js-61DAFB?style=flat&logo=react&logoColor=black" />
       <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
       <img alt="Tailwind CSS" src="https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+      <img alt="Bootstrap" src="https://img.shields.io/badge/-Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
     </td>
   </tr>
 
   <tr>
-    <td><strong>Backend &amp; AI</strong></td>
+    <td><strong>State &amp; Testing</strong></td>
+    <td>
+      <img alt="Zustand" src="https://img.shields.io/badge/-Zustand-443E38?style=flat&logo=react&logoColor=white" />
+      <img alt="Jotai" src="https://img.shields.io/badge/-Jotai-000000?style=flat&logo=react&logoColor=white" />
+      <img alt="TanStack Query" src="https://img.shields.io/badge/-TanStack%20Query-FF4154?style=flat&logo=reactquery&logoColor=white" />
+      <img alt="Jest" src="https://img.shields.io/badge/-Jest-C21325?style=flat&logo=jest&logoColor=white" />
+    </td>
+  </tr>
+
+  <tr>
+    <td><strong>Backend &amp; Core</strong></td>
     <td>
       <img alt="NestJS" src="https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" />
       <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
       <img alt="Express" src="https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white" />
-      <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" />
-      <img alt="RAG &amp; LLM" src="https://img.shields.io/badge/-RAG%20%26%20LLM-412991?style=flat&logo=openai&logoColor=white" />
+      <img alt="OOP &amp; Data Structures" src="https://img.shields.io/badge/-OOP%20%26%20DSA-5C2D91?style=flat" />
     </td>
   </tr>
 
   <tr>
     <td><strong>Databases</strong></td>
     <td>
-      <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
       <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
       <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+      <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" />
     </td>
   </tr>
 
   <tr>
-    <td><strong>DevOps &amp; Tools</strong></td>
+    <td><strong>AI &amp; Tools</strong></td>
     <td>
-      <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-      <img alt="GitHub Actions" src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
-      <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
+      <img alt="Gemini" src="https://img.shields.io/badge/-Gemini%20(RAG)-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
+      <img alt="Cursor.ai" src="https://img.shields.io/badge/-Cursor.ai-000000?style=flat&logo=cursor&logoColor=white" />
+      <img alt="Antigravity" src="https://img.shields.io/badge/-Antigravity-4285F4?style=flat&logo=google&logoColor=white" />
       <a href="https://code.visualstudio.com/"><img alt="VS Code" src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" /></a>
-      <a href="https://figma.com/"><img alt="Figma" src="https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white" /></a>
+      <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
       <a href="https://github.com/kazi-ziaur-rahman-majba"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
-
-  <tr>
-    <td><strong>CLIs &amp; OS</strong></td>
-    <td>
-      <img alt="Bash" src="https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" />
-      <img alt="PowerShell" src="https://img.shields.io/badge/-PowerShell-5391FE?style=flat&logo=powershell&logoColor=white" />
-      <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D6?style=flat&logo=windows&logoColor=white" />
-      <img alt="Ubuntu" src="https://img.shields.io/badge/-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white" />
     </td>
   </tr>
 
