@@ -1,84 +1,94 @@
-<!-- 👁️‍🗨️ Profile Views -->
+<!-- 🏗️ Architecture Banner (Auto Dark / Light Mode) -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=majbaulhoque&label=👁️‍🗨️+Profile+Views&color=blueviolet&style=flat-square" alt="Profile Views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architect-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architect-light.svg" />
+    <img alt="Kazi Ziaur Rahman Majba - Full Stack Developer Architecture" src="./assets/architect-light.svg" width="100%" />
+  </picture>
 </p>
 
-<!-- 🌐 Portfolio Website Badge -->
+<!-- 👁️‍🗨️ Profile Views & 🌐 Portfolio -->
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kazi-ziaur-rahman-majba&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
   <a href="https://majba.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐 Portfolio Website-Visit-blueviolet?style=for-the-badge" alt="Portfolio Website" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blueviolet?style=for-the-badge" alt="Portfolio Website" />
   </a>
 </p>
 
 <table>
-<tr><th align="left">Property</th><th>Data</th></tr>
+  <tr>
+    <th align="left">Category</th>
+    <th align="left">Technologies &amp; Links</th>
+  </tr>
 
-<tr>
-  <td><strong>Language</strong></td>
-  <td>
-    <img alt="JavaScript Badge" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  </td>
-</tr>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+      <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" />
+    </td>
+  </tr>
 
-<tr>
-  <td><strong>Domain Knowledge</strong></td>
-  <td>
-    <img alt="Web Dev" src="https://img.shields.io/badge/-Web%20Development-blue?style=flat&logo=html5&logoColor=white" />
-  </td>
-</tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black" />
+      <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+      <img alt="Tailwind CSS" src="https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+    </td>
+  </tr>
 
-<tr>
-  <td><strong>IDEs</strong></td>
-  <td>
-    <a href="https://code.visualstudio.com/"><img alt="VS Code" src="https://img.shields.io/badge/-VS%20Code-007ACC?logo=visual-studio-code&logoColor=white" /></a>
-    <a href="https://github.com/"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-black?logo=github" /></a>
-    <a href="https://figma.com/"><img alt="Figma" src="https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white" /></a>
-  </td>
-</tr>
+  <tr>
+    <td><strong>Backend &amp; AI</strong></td>
+    <td>
+      <img alt="NestJS" src="https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" />
+      <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+      <img alt="Express" src="https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white" />
+      <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" />
+      <img alt="RAG &amp; LLM" src="https://img.shields.io/badge/-RAG%20%26%20LLM-412991?style=flat&logo=openai&logoColor=white" />
+    </td>
+  </tr>
 
-<tr>
-  <td><strong>CLIs</strong></td>
-  <td>
-    <img alt="Bash" src="https://img.shields.io/badge/-Bash-black?logo=gnu-bash" />
-    <img alt="PowerShell" src="https://img.shields.io/badge/-PowerShell-blue?logo=powershell" />
-  </td>
-</tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td>
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+      <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+      <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+    </td>
+  </tr>
 
-<tr>
-  <td><strong>Operating Systems</strong></td>
-  <td>
-    <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D6?logo=windows&logoColor=white" />
-    <img alt="Ubuntu" src="https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white" />
-  </td>
-</tr>
+  <tr>
+    <td><strong>DevOps &amp; Tools</strong></td>
+    <td>
+      <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+      <img alt="GitHub Actions" src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+      <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
+      <a href="https://code.visualstudio.com/"><img alt="VS Code" src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" /></a>
+      <a href="https://figma.com/"><img alt="Figma" src="https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white" /></a>
+      <a href="https://github.com/kazi-ziaur-rahman-majba"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
 
-<tr>
-  <td><strong>Libraries & Frameworks</strong></td>
-  <td>
-    <img alt="React" src="https://img.shields.io/badge/-React-blue?style=flat&logo=react&logoColor=white" />
-    <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js&logoColor=white" />
-    <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-    <img alt="Tailwind CSS" src="https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-  </td>
-</tr>
+  <tr>
+    <td><strong>CLIs &amp; OS</strong></td>
+    <td>
+      <img alt="Bash" src="https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" />
+      <img alt="PowerShell" src="https://img.shields.io/badge/-PowerShell-5391FE?style=flat&logo=powershell&logoColor=white" />
+      <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D6?style=flat&logo=windows&logoColor=white" />
+      <img alt="Ubuntu" src="https://img.shields.io/badge/-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white" />
+    </td>
+  </tr>
 
-<tr>
-  <td><strong>Tools & Platforms</strong></td>
-  <td>
-    <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-yellow?logo=firebase" />
-    <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-green?logo=mongodb" />
-    <img alt="Docker" src="https://img.shields.io/badge/-Docker-blue?logo=docker" />
-  </td>
-</tr>
-
-<tr>
-  <td><strong>Socials</strong></td>
-  <td>
-    <a href="https://twitter.com/Majba24181683"><img alt="Twitter" src="https://img.shields.io/badge/-@Majba24181683-1DA1F2?style=flat&logo=Twitter&logoColor=white" /></a>
-    <a href="https://www.linkedin.com/in/kazi-ziaur-rahman-majba-a089b71ba/"><img alt="LinkedIn" src="https://img.shields.io/badge/-Kazi Ziaur Rahman Majba-0077B5?style=flat&logo=LinkedIn&logoColor=white" /></a>
-    <a href="https://www.facebook.com/maj.ba.963/"><img alt="Facebook" src="https://img.shields.io/badge/-maj.ba.963-1877F2?style=flat&logo=Facebook&logoColor=white" /></a>
-    <a href="https://www.instagram.com/___majba___/"><img alt="Instagram" src="https://img.shields.io/badge/-___majba___-E4405F?style=flat&logo=Instagram&logoColor=white" /></a>
-    <a href="mailto:majba9399@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-majba9399@gmail.com-red?style=flat&logo=gmail&logoColor=white" /></a>
-  </td>
-</tr>
+  <tr>
+    <td><strong>Socials</strong></td>
+    <td>
+      <a href="https://twitter.com/Majba24181683"><img alt="Twitter" src="https://img.shields.io/badge/-%40Majba24181683-1DA1F2?style=flat&logo=x&logoColor=white" /></a>
+      <a href="https://www.linkedin.com/in/kazi-ziaur-rahman-majba-a089b71ba/"><img alt="LinkedIn" src="https://img.shields.io/badge/-Kazi%20Ziaur%20Rahman%20Majba-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
+      <a href="https://www.facebook.com/maj.ba.963/"><img alt="Facebook" src="https://img.shields.io/badge/-maj.ba.963-1877F2?style=flat&logo=facebook&logoColor=white" /></a>
+      <a href="https://www.instagram.com/___majba___/"><img alt="Instagram" src="https://img.shields.io/badge/-______majba______-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
+      <a href="mailto:majba9399@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-majba9399%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
+    </td>
+  </tr>
 </table>
