@@ -7,9 +7,8 @@
   </picture>
 </p>
 
-<!-- 👁️‍🗨️ Profile Views & 🌐 Portfolio -->
+<!-- 🌐 Portfolio -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kazi-ziaur-rahman-majba&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
   <a href="https://majba.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blueviolet?style=for-the-badge" alt="Portfolio Website" />
   </a>
