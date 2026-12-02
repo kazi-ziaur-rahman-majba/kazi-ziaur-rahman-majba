@@ -1,4 +1,3 @@
-<!-- 🏗️ Architecture Banner (Auto Dark / Light Mode) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/architect-dark.svg" />
