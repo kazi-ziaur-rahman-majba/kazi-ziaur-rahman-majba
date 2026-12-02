@@ -63,7 +63,7 @@ def build_svg(contributions, theme):
     colors = PALETTES[theme]
     end_date = max(contributions)
     start_date = end_date - dt.timedelta(days=364)
-    grid_start = start_date - dt.timedelta(days=start_date.weekday())
+    grid_start = start_date - dt.timedelta(days=(start_date.weekday() + 1) % 7)
     week_count = ((end_date - grid_start).days // 7) + 1
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" '
@@ -97,13 +97,13 @@ def build_svg(contributions, theme):
     parts.extend(month_labels)
 
     for day_name, weekday in (
-        ("Mon", 0),
-        ("Tue", 1),
-        ("Wed", 2),
-        ("Thu", 3),
-        ("Fri", 4),
-        ("Sat", 5),
-        ("Sun", 6),
+        ("Sun", 0),
+        ("Mon", 1),
+        ("Tue", 2),
+        ("Wed", 3),
+        ("Thu", 4),
+        ("Fri", 5),
+        ("Sat", 6),
     ):
         y = GRID_Y + weekday * CELL_STEP_Y + 14
         parts.append(
@@ -152,7 +152,7 @@ def main():
     contributions = fetch_contributions()
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     for theme in PALETTES:
-        output_path = os.path.join(OUTPUT_DIR, f"github-activity-{theme}.svg")
+        output_path = os.path.join(OUTPUT_DIR, f"contribution-calendar-{theme}.svg")
         with open(output_path, "w", encoding="utf-8") as output:
             output.write(build_svg(contributions, theme))
         print(f"Generated {output_path}")
