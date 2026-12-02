@@ -8,9 +8,9 @@ USERNAME = os.environ.get("GITHUB_USERNAME", "kazi-ziaur-rahman-majba")
 API_URL = f"https://github-contributions-api.jogruber.de/v4/{USERNAME}?y=last"
 OUTPUT_DIR = "assets"
 
-WIDTH, HEIGHT = 1040, 260
-GRID_X, GRID_Y = 62, 100
-CELL_SIZE, CELL_STEP = 13, 17
+WIDTH, HEIGHT = 1040, 276
+GRID_X, GRID_Y = 62, 106
+CELL_SIZE, CELL_STEP = 16, 18
 PALETTES = {
     "dark": {
         "background": "#0d1117",
@@ -19,7 +19,7 @@ PALETTES = {
         "rule": "#30363d",
         "accent": "#238636",
         "cells": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
-        "cell_text": ["#8b949e", "#c9d1d9", "#ffffff", "#0d1117", "#0d1117"],
+        "cell_text": ["#c9d1d9", "#e6edf3", "#ffffff", "#0d1117", "#0d1117"],
     },
     "light": {
         "background": "#ffffff",
@@ -82,11 +82,11 @@ def build_svg(contributions, theme):
         "GitHub Activity</text>",
         f'<line x1="24" y1="48" x2="{WIDTH - 24}" y2="48" stroke="{colors["rule"]}"/>',
         f'<line x1="24" y1="66" x2="{WIDTH - 24}" y2="66" stroke="{colors["accent"]}"/>',
-        f'<text x="44" y="88" font-size="9" fill="{colors["accent"]}">'
+        f'<text x="44" y="88" font-size="11" fill="{colors["accent"]}">'
         "Contributions</text>",
         f'<rect x="{WIDTH - 178}" y="73" width="154" height="18" rx="9" '
         f'fill="{colors["accent"]}" opacity=".22"/>',
-        f'<text x="{WIDTH - 101}" y="85.5" text-anchor="middle" font-size="9" '
+        f'<text x="{WIDTH - 101}" y="85.5" text-anchor="middle" font-size="10" '
         f'fill="{colors["text"]}">{total:,} contributions</text>',
     ]
 
@@ -99,7 +99,7 @@ def build_svg(contributions, theme):
             x = GRID_X + week * CELL_STEP
             if x - previous_label_x >= 28:
                 month_labels.append(
-                    f'<text x="{x}" y="96" font-size="8" fill="{colors["muted"]}">'
+                    f'<text x="{x}" y="101" font-size="9" fill="{colors["muted"]}">'
                     f"{date.strftime('%b')}</text>"
                 )
                 previous_label_x = x
@@ -108,7 +108,7 @@ def build_svg(contributions, theme):
     for day_name, weekday in (("Mon", 0), ("Wed", 2), ("Fri", 4)):
         y = GRID_Y + weekday * CELL_STEP + 9
         parts.append(
-            f'<text x="24" y="{y}" font-size="8" fill="{colors["muted"]}">'
+            f'<text x="24" y="{y}" font-size="9" fill="{colors["muted"]}">'
             f"{day_name}</text>"
         )
 
@@ -125,12 +125,13 @@ def build_svg(contributions, theme):
                 f'<g><title>{html.escape(label)}</title>'
                 f'<rect x="{x}" y="{y}" width="{CELL_SIZE}" height="{CELL_SIZE}" '
                 f'rx="2" fill="{colors["cells"][level]}"/>'
-                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 9.5:g}" text-anchor="middle" '
-                f'font-size="5.2" fill="{colors["cell_text"][level]}">{count}</text></g>'
+                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 11:g}" text-anchor="middle" '
+                f'font-size="7" font-weight="700" fill="{colors["cell_text"][level]}">'
+                f"{count}</text></g>"
             )
 
-    legend_y = 232
-    parts.append(f'<text x="24" y="{legend_y + 9}" font-size="8" fill="{colors["muted"]}">Less</text>')
+    legend_y = 248
+    parts.append(f'<text x="24" y="{legend_y + 10}" font-size="9" fill="{colors["muted"]}">Less</text>')
     legend_x = 55
     for level, color in enumerate(colors["cells"]):
         x = legend_x + level * 17
@@ -140,7 +141,7 @@ def build_svg(contributions, theme):
     parts.extend(
         [
             f'<text x="{legend_x + 5 * 17 + 3}" y="{legend_y + 9}" '
-            f'font-size="8" fill="{colors["muted"]}">More</text>',
+            f'font-size="9" fill="{colors["muted"]}">More</text>',
             "</svg>",
         ]
     )

@@ -16,7 +16,6 @@
 </p>
 
 <!-- 📊 GitHub Contribution Calendar -->
-<h2>GitHub Activity</h2>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg" />
