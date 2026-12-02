@@ -164,7 +164,7 @@ def main():
     contributions = fetch_contributions()
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     for theme in PALETTES:
-        output_path = os.path.join(OUTPUT_DIR, f"contribution-calendar-{theme}.svg")
+        output_path = os.path.join(OUTPUT_DIR, f"contribution-calendar-v2-{theme}.svg")
         with open(output_path, "w", encoding="utf-8") as output:
             output.write(build_svg(contributions, theme))
         print(f"Generated {output_path}")
