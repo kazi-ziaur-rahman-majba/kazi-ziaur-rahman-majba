@@ -15,6 +15,14 @@
   </a>
 </p>
 
+<!-- 📊 GitHub Contribution Calendar -->
+<h2>GitHub Activity</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-activity-light.svg" />
+  <img alt="GitHub contribution calendar with daily contribution counts" src="./assets/github-activity-light.svg" width="100%" />
+</picture>
+
 <table>
   <tr>
     <th align="left">Category</th>

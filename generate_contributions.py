@@ -1,0 +1,161 @@
+import datetime as dt
+import html
+import json
+import os
+import urllib.request
+
+USERNAME = os.environ.get("GITHUB_USERNAME", "kazi-ziaur-rahman-majba")
+API_URL = f"https://github-contributions-api.jogruber.de/v4/{USERNAME}?y=last"
+OUTPUT_DIR = "assets"
+
+WIDTH, HEIGHT = 1040, 260
+GRID_X, GRID_Y = 62, 100
+CELL_SIZE, CELL_STEP = 13, 17
+PALETTES = {
+    "dark": {
+        "background": "#0d1117",
+        "text": "#e6edf3",
+        "muted": "#8b949e",
+        "rule": "#30363d",
+        "accent": "#238636",
+        "cells": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
+        "cell_text": ["#8b949e", "#c9d1d9", "#ffffff", "#0d1117", "#0d1117"],
+    },
+    "light": {
+        "background": "#ffffff",
+        "text": "#1f2328",
+        "muted": "#59636e",
+        "rule": "#d1d9e0",
+        "accent": "#1f883d",
+        "cells": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
+        "cell_text": ["#59636e", "#1f2328", "#1f2328", "#ffffff", "#ffffff"],
+    },
+}
+
+
+def fetch_contributions():
+    request = urllib.request.Request(
+        API_URL, headers={"User-Agent": "github-profile-contribution-calendar"}
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        payload = json.loads(response.read().decode("utf-8"))
+
+    raw_contributions = payload.get("contributions")
+    if not isinstance(raw_contributions, list) or not raw_contributions:
+        raise ValueError("Contribution API returned no contribution days.")
+
+    contributions = {}
+    for item in raw_contributions:
+        date = dt.date.fromisoformat(item["date"])
+        count = item["count"]
+        level = item["level"]
+        if not isinstance(count, int) or count < 0:
+            raise ValueError(f"Invalid contribution count for {date}.")
+        if not isinstance(level, int) or not 0 <= level < len(PALETTES["dark"]["cells"]):
+            raise ValueError(f"Invalid contribution level for {date}.")
+        contributions[date] = (count, level)
+
+    return contributions
+
+
+def build_svg(contributions, theme):
+    colors = PALETTES[theme]
+    end_date = max(contributions)
+    start_date = end_date - dt.timedelta(days=364)
+    grid_start = start_date - dt.timedelta(days=start_date.weekday())
+    week_count = ((end_date - grid_start).days // 7) + 1
+    total = sum(
+        count
+        for date, (count, _) in contributions.items()
+        if start_date <= date <= end_date
+    )
+
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" '
+        f'viewBox="0 0 {WIDTH} {HEIGHT}" role="img" '
+        f'aria-label="{html.escape(f"GitHub contributions for {USERNAME}")}">',
+        "<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}"
+        ".title{font-family:Arial,Helvetica,sans-serif;font-weight:700}"
+        "</style>",
+        f'<rect width="{WIDTH}" height="{HEIGHT}" rx="8" fill="{colors["background"]}"/>',
+        f'<text class="title" x="24" y="34" font-size="21" fill="{colors["text"]}">'
+        "GitHub Activity</text>",
+        f'<line x1="24" y1="48" x2="{WIDTH - 24}" y2="48" stroke="{colors["rule"]}"/>',
+        f'<line x1="24" y1="66" x2="{WIDTH - 24}" y2="66" stroke="{colors["accent"]}"/>',
+        f'<text x="44" y="88" font-size="9" fill="{colors["accent"]}">'
+        "Contributions</text>",
+        f'<rect x="{WIDTH - 178}" y="73" width="154" height="18" rx="9" '
+        f'fill="{colors["accent"]}" opacity=".22"/>',
+        f'<text x="{WIDTH - 101}" y="85.5" text-anchor="middle" font-size="9" '
+        f'fill="{colors["text"]}">{total:,} contributions</text>',
+    ]
+
+    month_labels = []
+    previous_label_x = -100
+    for offset in range((end_date - start_date).days + 1):
+        date = start_date + dt.timedelta(days=offset)
+        if date.day == 1 or date == start_date:
+            week = (date - grid_start).days // 7
+            x = GRID_X + week * CELL_STEP
+            if x - previous_label_x >= 28:
+                month_labels.append(
+                    f'<text x="{x}" y="96" font-size="8" fill="{colors["muted"]}">'
+                    f"{date.strftime('%b')}</text>"
+                )
+                previous_label_x = x
+    parts.extend(month_labels)
+
+    for day_name, weekday in (("Mon", 0), ("Wed", 2), ("Fri", 4)):
+        y = GRID_Y + weekday * CELL_STEP + 9
+        parts.append(
+            f'<text x="24" y="{y}" font-size="8" fill="{colors["muted"]}">'
+            f"{day_name}</text>"
+        )
+
+    for week in range(week_count):
+        for weekday in range(7):
+            date = grid_start + dt.timedelta(days=week * 7 + weekday)
+            if not start_date <= date <= end_date:
+                continue
+            count, level = contributions.get(date, (0, 0))
+            x = GRID_X + week * CELL_STEP
+            y = GRID_Y + weekday * CELL_STEP
+            label = f"{date.strftime('%b')} {date.day}: {count} contributions"
+            parts.append(
+                f'<g><title>{html.escape(label)}</title>'
+                f'<rect x="{x}" y="{y}" width="{CELL_SIZE}" height="{CELL_SIZE}" '
+                f'rx="2" fill="{colors["cells"][level]}"/>'
+                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 9.5:g}" text-anchor="middle" '
+                f'font-size="5.2" fill="{colors["cell_text"][level]}">{count}</text></g>'
+            )
+
+    legend_y = 232
+    parts.append(f'<text x="24" y="{legend_y + 9}" font-size="8" fill="{colors["muted"]}">Less</text>')
+    legend_x = 55
+    for level, color in enumerate(colors["cells"]):
+        x = legend_x + level * 17
+        parts.append(
+            f'<rect x="{x}" y="{legend_y}" width="13" height="13" rx="2" fill="{color}"/>'
+        )
+    parts.extend(
+        [
+            f'<text x="{legend_x + 5 * 17 + 3}" y="{legend_y + 9}" '
+            f'font-size="8" fill="{colors["muted"]}">More</text>',
+            "</svg>",
+        ]
+    )
+    return "\n".join(parts)
+
+
+def main():
+    contributions = fetch_contributions()
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    for theme in PALETTES:
+        output_path = os.path.join(OUTPUT_DIR, f"github-activity-{theme}.svg")
+        with open(output_path, "w", encoding="utf-8") as output:
+            output.write(build_svg(contributions, theme))
+        print(f"Generated {output_path}")
+
+
+if __name__ == "__main__":
+    main()
