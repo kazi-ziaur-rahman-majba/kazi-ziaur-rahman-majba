@@ -3,10 +3,8 @@
 <rect width="1100" height="295" rx="8" fill="#ffffff"/>
 <text class="title" x="24" y="34" font-size="21" fill="#1f2328">GitHub Activity</text>
 <line x1="24" y1="48" x2="1076" y2="48" stroke="#d1d9e0"/>
-<line x1="24" y1="66" x2="1076" y2="66" stroke="#1f883d"/>
+<line x1="110" y1="66" x2="990" y2="66" stroke="#1f883d"/>
 <text x="44" y="88" font-size="11" fill="#1f883d">Contributions</text>
-<rect x="890" y="18" width="186" height="26" rx="13" fill="#1f883d"/>
-<text x="983" y="35.5" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2,761 contributions</text>
 <text x="40" y="101" font-size="9" fill="#59636e">Dec</text>
 <text x="120" y="101" font-size="9" fill="#59636e">Jan</text>
 <text x="200" y="101" font-size="9" fill="#59636e">Feb</text>
