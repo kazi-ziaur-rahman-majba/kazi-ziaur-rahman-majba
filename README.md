@@ -32,7 +32,6 @@
     <td>
       <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
       <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-      <img alt="Go" src="https://img.shields.io/badge/-Go%20(Golang)-00ADD8?style=flat&logo=go&logoColor=white" />
       <img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" />
     </td>
   </tr>
