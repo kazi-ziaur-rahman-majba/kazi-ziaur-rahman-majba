@@ -8,9 +8,10 @@ USERNAME = os.environ.get("GITHUB_USERNAME", "kazi-ziaur-rahman-majba")
 API_URL = f"https://github-contributions-api.jogruber.de/v4/{USERNAME}?y=last"
 OUTPUT_DIR = "assets"
 
-WIDTH, HEIGHT = 1100, 276
+WIDTH, HEIGHT = 1100, 295
 GRID_X, GRID_Y = 40, 106
-CELL_SIZE, CELL_STEP = 19, 20
+CELL_SIZE = 20
+CELL_STEP_X, CELL_STEP_Y = 20, 22
 PALETTES = {
     "dark": {
         "background": "#0d1117",
@@ -96,7 +97,7 @@ def build_svg(contributions, theme):
         date = start_date + dt.timedelta(days=offset)
         if date.day == 1 or date == start_date:
             week = (date - grid_start).days // 7
-            x = GRID_X + week * CELL_STEP
+            x = GRID_X + week * CELL_STEP_X
             if x - previous_label_x >= 28:
                 month_labels.append(
                     f'<text x="{x}" y="101" font-size="9" fill="{colors["muted"]}">'
@@ -105,8 +106,16 @@ def build_svg(contributions, theme):
                 previous_label_x = x
     parts.extend(month_labels)
 
-    for day_name, weekday in (("Mon", 0), ("Wed", 2), ("Fri", 4)):
-        y = GRID_Y + weekday * CELL_STEP + 10
+    for day_name, weekday in (
+        ("Mon", 0),
+        ("Tue", 1),
+        ("Wed", 2),
+        ("Thu", 3),
+        ("Fri", 4),
+        ("Sat", 5),
+        ("Sun", 6),
+    ):
+        y = GRID_Y + weekday * CELL_STEP_Y + 14
         parts.append(
             f'<text x="8" y="{y}" font-size="9" fill="{colors["muted"]}">'
             f"{day_name}</text>"
@@ -118,19 +127,20 @@ def build_svg(contributions, theme):
             if not start_date <= date <= end_date:
                 continue
             count, level = contributions.get(date, (0, 0))
-            x = GRID_X + week * CELL_STEP
-            y = GRID_Y + weekday * CELL_STEP
+            x = GRID_X + week * CELL_STEP_X
+            y = GRID_Y + weekday * CELL_STEP_Y
             label = f"{date.strftime('%b')} {date.day}: {count} contributions"
             parts.append(
                 f'<g><title>{html.escape(label)}</title>'
                 f'<rect x="{x}" y="{y}" width="{CELL_SIZE}" height="{CELL_SIZE}" '
-                f'rx="2" fill="{colors["cells"][level]}"/>'
-                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 13:g}" text-anchor="middle" '
-                f'font-size="8" font-weight="700" fill="{colors["cell_text"][level]}">'
+                f'rx="2" fill="{colors["cells"][level]}" '
+                f'stroke="{colors["background"]}" stroke-width="1"/>'
+                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 14:g}" text-anchor="middle" '
+                f'font-size="9" font-weight="700" fill="{colors["cell_text"][level]}">'
                 f"{count}</text></g>"
             )
 
-    legend_y = 248
+    legend_y = 271
     parts.append(f'<text x="24" y="{legend_y + 10}" font-size="9" fill="{colors["muted"]}">Less</text>')
     legend_x = 55
     for level, color in enumerate(colors["cells"]):
