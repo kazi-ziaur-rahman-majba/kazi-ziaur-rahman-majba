@@ -8,7 +8,7 @@ on:
       - generate_contributions.py
       - .github/workflows/update-contributions.yml
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:

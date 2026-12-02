@@ -19,6 +19,7 @@ PALETTES = {
         "muted": "#8b949e",
         "rule": "#30363d",
         "accent": "#238636",
+        "badge_text": "#ffffff",
         "cells": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
         "cell_text": ["#c9d1d9", "#e6edf3", "#ffffff", "#0d1117", "#0d1117"],
     },
@@ -28,6 +29,7 @@ PALETTES = {
         "muted": "#59636e",
         "rule": "#d1d9e0",
         "accent": "#1f883d",
+        "badge_text": "#ffffff",
         "cells": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
         "cell_text": ["#59636e", "#1f2328", "#1f2328", "#ffffff", "#ffffff"],
     },
@@ -85,10 +87,11 @@ def build_svg(contributions, theme):
         f'<line x1="24" y1="66" x2="{WIDTH - 24}" y2="66" stroke="{colors["accent"]}"/>',
         f'<text x="44" y="88" font-size="11" fill="{colors["accent"]}">'
         "Contributions</text>",
-        f'<rect x="{WIDTH - 178}" y="73" width="154" height="18" rx="9" '
-        f'fill="{colors["accent"]}" opacity=".22"/>',
-        f'<text x="{WIDTH - 101}" y="85.5" text-anchor="middle" font-size="10" '
-        f'fill="{colors["text"]}">{total:,} contributions</text>',
+        f'<rect x="{WIDTH - 210}" y="18" width="186" height="26" rx="13" '
+        f'fill="{colors["accent"]}"/>',
+        f'<text x="{WIDTH - 117}" y="35.5" text-anchor="middle" font-size="11" '
+        f'font-weight="700" fill="{colors["badge_text"]}">'
+        f"{total:,} contributions</text>",
     ]
 
     month_labels = []
