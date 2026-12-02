@@ -8,9 +8,9 @@ USERNAME = os.environ.get("GITHUB_USERNAME", "kazi-ziaur-rahman-majba")
 API_URL = f"https://github-contributions-api.jogruber.de/v4/{USERNAME}?y=last"
 OUTPUT_DIR = "assets"
 
-WIDTH, HEIGHT = 1040, 276
-GRID_X, GRID_Y = 62, 106
-CELL_SIZE, CELL_STEP = 16, 18
+WIDTH, HEIGHT = 1100, 276
+GRID_X, GRID_Y = 40, 106
+CELL_SIZE, CELL_STEP = 19, 20
 PALETTES = {
     "dark": {
         "background": "#0d1117",
@@ -106,9 +106,9 @@ def build_svg(contributions, theme):
     parts.extend(month_labels)
 
     for day_name, weekday in (("Mon", 0), ("Wed", 2), ("Fri", 4)):
-        y = GRID_Y + weekday * CELL_STEP + 9
+        y = GRID_Y + weekday * CELL_STEP + 10
         parts.append(
-            f'<text x="24" y="{y}" font-size="9" fill="{colors["muted"]}">'
+            f'<text x="8" y="{y}" font-size="9" fill="{colors["muted"]}">'
             f"{day_name}</text>"
         )
 
@@ -125,8 +125,8 @@ def build_svg(contributions, theme):
                 f'<g><title>{html.escape(label)}</title>'
                 f'<rect x="{x}" y="{y}" width="{CELL_SIZE}" height="{CELL_SIZE}" '
                 f'rx="2" fill="{colors["cells"][level]}"/>'
-                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 11:g}" text-anchor="middle" '
-                f'font-size="7" font-weight="700" fill="{colors["cell_text"][level]}">'
+                f'<text x="{x + CELL_SIZE / 2:g}" y="{y + 13:g}" text-anchor="middle" '
+                f'font-size="8" font-weight="700" fill="{colors["cell_text"][level]}">'
                 f"{count}</text></g>"
             )
 
