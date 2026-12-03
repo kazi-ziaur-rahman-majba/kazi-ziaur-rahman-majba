@@ -8,7 +8,7 @@ on:
       - generate_contributions.py
       - .github/workflows/update-contributions.yml
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 0 * * *" # 06:17 Bangladesh time
   workflow_dispatch:
 
 permissions:
