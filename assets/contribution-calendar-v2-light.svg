@@ -27,7 +27,6 @@
 <text x="8" y="208" font-size="9" fill="#59636e">Thu</text>
 <text x="8" y="230" font-size="9" fill="#59636e">Fri</text>
 <text x="8" y="252" font-size="9" fill="#59636e">Sat</text>
-<g><title>Dec 5: 0 contributions</title><rect x="40" y="216" width="20" height="20" rx="2" fill="#ebedf0" stroke="#ffffff" stroke-width="1"/><text x="50" y="230" text-anchor="middle" font-size="9" font-weight="700" fill="#59636e">0</text></g>
 <g><title>Dec 6: 0 contributions</title><rect x="40" y="238" width="20" height="20" rx="2" fill="#ebedf0" stroke="#ffffff" stroke-width="1"/><text x="50" y="252" text-anchor="middle" font-size="9" font-weight="700" fill="#59636e">0</text></g>
 <g><title>Dec 7: 5 contributions</title><rect x="60" y="106" width="20" height="20" rx="2" fill="#9be9a8" stroke="#ffffff" stroke-width="1"/><text x="70" y="120" text-anchor="middle" font-size="9" font-weight="700" fill="#1f2328">5</text></g>
 <g><title>Dec 8: 4 contributions</title><rect x="60" y="128" width="20" height="20" rx="2" fill="#9be9a8" stroke="#ffffff" stroke-width="1"/><text x="70" y="142" text-anchor="middle" font-size="9" font-weight="700" fill="#1f2328">4</text></g>
@@ -392,6 +391,7 @@
 <g><title>Dec 2: 23 contributions</title><rect x="1080" y="172" width="20" height="20" rx="2" fill="#30a14e" stroke="#ffffff" stroke-width="1"/><text x="1090" y="186" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">23</text></g>
 <g><title>Dec 3: 9 contributions</title><rect x="1080" y="194" width="20" height="20" rx="2" fill="#9be9a8" stroke="#ffffff" stroke-width="1"/><text x="1090" y="208" text-anchor="middle" font-size="9" font-weight="700" fill="#1f2328">9</text></g>
 <g><title>Dec 4: 0 contributions</title><rect x="1080" y="216" width="20" height="20" rx="2" fill="#ebedf0" stroke="#ffffff" stroke-width="1"/><text x="1090" y="230" text-anchor="middle" font-size="9" font-weight="700" fill="#59636e">0</text></g>
+<g><title>Dec 5: 0 contributions</title><rect x="1080" y="238" width="20" height="20" rx="2" fill="#ebedf0" stroke="#ffffff" stroke-width="1"/><text x="1090" y="252" text-anchor="middle" font-size="9" font-weight="700" fill="#59636e">0</text></g>
 <text x="24" y="281" font-size="9" fill="#59636e">Less</text>
 <rect x="55" y="271" width="13" height="13" rx="2" fill="#ebedf0"/>
 <rect x="72" y="271" width="13" height="13" rx="2" fill="#9be9a8"/>
