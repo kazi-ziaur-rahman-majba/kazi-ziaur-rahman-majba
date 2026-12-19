@@ -8,7 +8,7 @@
 
 <!-- 🌐 Portfolio -->
 <p align="center">
-  <a href="https://majba.netlify.app/" target="_blank">
+  <a href="https://kazi-ziaur-rahman-majba.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blueviolet?style=for-the-badge" alt="Portfolio Website" />
   </a>
 </p>
