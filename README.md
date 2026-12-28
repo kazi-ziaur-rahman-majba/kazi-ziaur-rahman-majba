@@ -15,9 +15,9 @@
 
 <!-- 📊 GitHub Contribution Calendar -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-calendar-v2-dark.svg?v=20261227" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-calendar-v2-light.svg?v=20261227" />
-  <img alt="GitHub contribution calendar with daily contribution counts" src="./assets/contribution-calendar-v2-light.svg?v=20261227" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-calendar-v2-dark.svg?v=20261228" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-calendar-v2-light.svg?v=20261228" />
+  <img alt="GitHub contribution calendar with daily contribution counts" src="./assets/contribution-calendar-v2-light.svg?v=20261228" width="100%" />
 </picture>
 
 <table>
