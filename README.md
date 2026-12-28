@@ -8,13 +8,8 @@
 
 <!-- 🌐 Portfolio & LinkedIn -->
 <p align="center">
-  <a href="https://kazi-ziaur-rahman-majba.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/kazi-ziaur-rahman-majba-a089b71ba/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
+  <a href="https://kazi-ziaur-rahman-majba.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/kazi-ziaur-rahman-majba-a089b71ba/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <!-- 📊 GitHub Contribution Calendar -->
