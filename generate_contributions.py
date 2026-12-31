@@ -83,7 +83,7 @@ def build_svg(contributions, theme):
         f'<text class="title" x="24" y="34" font-size="21" fill="{colors["text"]}">'
         "GitHub Activity</text>",
         f'<line x1="24" y1="48" x2="{WIDTH - 24}" y2="48" stroke="{colors["rule"]}"/>',
-        f'<line x1="110" y1="66" x2="{WIDTH - 110}" y2="66" stroke="{colors["accent"]}"/>',
+        f'<line x1="24" y1="66" x2="{WIDTH - 24}" y2="66" stroke="{colors["accent"]}"/>',
         f'<text x="44" y="88" font-size="11" fill="{colors["accent"]}">'
         "Contributions</text>",
         f'<rect x="{WIDTH - 210}" y="18" width="186" height="26" rx="13" '
