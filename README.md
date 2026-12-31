@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/architect-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/architect-light.svg" />
-    <img alt="Kazi Ziaur Rahman Majba - Full Stack Developer Architecture" src="./assets/architect-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architect-dark.svg?v=20261231" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architect-light.svg?v=20261231" />
+    <img alt="Kazi Ziaur Rahman Majba - Full Stack Developer Architecture" src="./assets/architect-light.svg?v=20261231" width="100%" />
   </picture>
 </p>
 

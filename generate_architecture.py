@@ -265,7 +265,7 @@ def build_svg(theme_name: str, c: dict, icons_dir: str | None) -> str:
 
       <text x="{cx}" y="{CY0 + 100}"
         text-anchor="middle" class="s"
-        font-size="42" fill="{c['ctext']}">
+        font-size="32" fill="{c['ctext']}">
         Full Stack Developer
       </text>
 
