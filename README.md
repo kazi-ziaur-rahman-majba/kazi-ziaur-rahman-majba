@@ -14,9 +14,9 @@
 
 <!-- 📊 GitHub Contribution Calendar -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kazi-ziaur-rahman-majba/kazi-ziaur-rahman-majba/main/assets/contribution-calendar-v2-dark.svg?v=20261231" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kazi-ziaur-rahman-majba/kazi-ziaur-rahman-majba/main/assets/contribution-calendar-v2-light.svg?v=20261231" />
-  <img alt="GitHub contribution calendar with daily contribution counts" src="https://raw.githubusercontent.com/kazi-ziaur-rahman-majba/kazi-ziaur-rahman-majba/main/assets/contribution-calendar-v2-light.svg?v=20261231" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kazi-ziaur-rahman-majba/kazi-ziaur-rahman-majba/main/assets/contribution-calendar-v2-dark.svg?v=20270101" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kazi-ziaur-rahman-majba/kazi-ziaur-rahman-majba/main/assets/contribution-calendar-v2-light.svg?v=20270101" />
+  <img alt="GitHub contribution calendar with daily contribution counts" src="https://raw.githubusercontent.com/kazi-ziaur-rahman-majba/kazi-ziaur-rahman-majba/main/assets/contribution-calendar-v2-light.svg?v=20270101" width="100%" />
 </picture>
 
 <table>
